@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "shiba",
+  "name": "SHIBA",
+  "author": "m0eak",
+  "version": "1.0.0",
+  "description": "Cream-orange kawaii Shiba Inu with 12 native frames (Baby / Child bandana / Adult star scarf)",
+  "license": "MIT",
+  "tags": ["shiba", "dog", "cute", "12-frame"],
+  "frames": 12,
+  "tspr": "shiba.tspr",
+  "preview": "preview.png"
+}
